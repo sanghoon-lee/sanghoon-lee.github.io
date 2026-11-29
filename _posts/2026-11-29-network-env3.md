@@ -32,8 +32,6 @@ tags:
 
 <img class="main-image" src="/assets/images/network-adapter-list.jpg" alt="가상 머신에서 설정할 수 있는 네트워크 연결 방식">
 
-네트워크 실습 환경을 구성하기에 앞서 `VirtualBox`에서 제공하는 네트워크 연결 방식의 특징을 살펴보겠습니다.
-
 **참고**
 
 > `VirtualBox`가 설치된 물리적인 컴퓨터를 **호스트(Host)**, `VirtualBox`에서 생성한 가상 머신을 **VM(Virtual Machine)**이라고 표현하겠습니다.
