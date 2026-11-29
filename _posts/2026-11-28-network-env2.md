@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[토이프로젝트] VirtualBox를 활용한 DMZ와 Trust Zone 실습 환경 구축: (2) 네트워크 보안 영역과 방화벽의 이해"
+title: "[토이프로젝트] VirtualBox를 활용한 DMZ와 Trust Zone 실습 환경 구축: (2) 네트워크 보안 영역의 구분과 방화벽의 역할"
 date: 2026-11-28
 series: network-test-env
 description: 네트워크를 여러 보안 영역으로 분리하는 이유를 알아보고, 외부망, DMZ, Trust Zone의 개념과 특징을 살펴봅니다. 또한 방화벽을 통해 서로 다른 네트워크 영역 간 접근을 제어하는 원리를 알아봅니다.
