@@ -6,3 +6,5 @@ posts:
     url: "/2026/11/27/network-env1/"
   - title: "(2) 네트워크 보안 영역의 구분과 방화벽의 역할"
     url: "/2026/11/28/network-env2/"
+  - title: "(3) 가상 네트워크 구성 방식의 이해"
+    url: "/2026/11/29/network-env3/"
