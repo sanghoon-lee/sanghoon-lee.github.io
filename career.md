@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 👤 Career
+mermaid: true
 permalink: /career/
 description: 스마트카드, 시스템 통합(SI), 스마트팩토리,
   금융·통신 기반 디지털 서비스 산업을 경험하며

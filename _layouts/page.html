@@ -2,6 +2,10 @@
 layout: default
 ---
 
+{% if page.mermaid %}
+  {% include mermaid.html %}
+{% endif %}
+
 <article class="page">
   <div class="page-content">
     {{ content }}
