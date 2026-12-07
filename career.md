@@ -2,20 +2,14 @@
 layout: page
 title: 👤 Career
 permalink: /career/
-description: 스마트카드, 시스템 통합(SI), 스마트팩토리, 금융·통신 기반 디지털 서비스 등 다양한 산업을 경험하며 기술적 전문성과 개발 리더로서의 역할을 확장해 온 개발자의 경력을 소개합니다.
+description: 2002년부터 스마트카드, 시스템 통합(SI), 스마트팩토리, 금융·통신 기반 디지털 서비스 산업을 경험해 온 개발자의 경력과 기술 영역 및 핵심 역할을 소개합니다.
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/career.css' | relative_url }}">
 
 ## Career Overview
 
-2002년 개발자로 경력을 시작하여 스마트카드, 시스템 통합(SI),
-스마트팩토리, 금융·통신 기반 디지털 서비스 등 다양한 산업 분야를
-경험해 왔습니다.
-
-다양한 산업을 경험하면서 기술적 전문성을 확장하고,
-개발조직 관리, 공동창업, 기술연구소 운영 등
-역할과 책임의 범위도 확장할 수 있었습니다.
+2002년 개발자로 경력을 시작하여 **스마트카드 → 시스템 통합(SI) → 스마트팩토리 → 금융·통신 기반 디지털 서비스** 산업으로 경험의 영역을 넓혀 왔습니다.
 
 <div class="career-summary">
   <div class="career-summary-item">
@@ -58,16 +52,16 @@ description: 스마트카드, 시스템 통합(SI), 스마트팩토리, 금융·
     </div>
 
     <div class="career-detail">
-      <div class="career-detail-label">Technical Domain</div>
+      <div class="career-detail-label">Technical Domains</div>
       <div class="career-detail-content">
         대규모 트래픽 처리, 서비스 아키텍처 개선
       </div>
     </div>
 
     <div class="career-detail">
-      <div class="career-detail-label">Role &amp; Responsibility</div>
+      <div class="career-detail-label">Core Responsibilities</div>
       <div class="career-detail-content">
-        서비스 개발 및 운영 리딩, 기술적 방향성 수립, 개발조직 관리
+        서비스 운영 안정화, 기술적 방향성 수립
       </div>
     </div>
 
@@ -94,17 +88,16 @@ description: 스마트카드, 시스템 통합(SI), 스마트팩토리, 금융·
     </div>
 
     <div class="career-detail">
-      <div class="career-detail-label">Technical Domain</div>
+      <div class="career-detail-label">Technical Domains</div>
       <div class="career-detail-content">
         산업용 IoT, 데이터 분석 및 시각화
       </div>
     </div>
 
     <div class="career-detail">
-      <div class="career-detail-label">Role &amp; Responsibility</div>
+      <div class="career-detail-label">Core Responsibilities</div>
       <div class="career-detail-content">
-        서비스 개발 및 운영 리딩, 기술적 방향성 수립, 개발조직 관리<BR>
-        기술연구소 운영, 정부 R&amp;D 과제 주관
+        개발조직 재정비, 기술적 방향성 수립, 정부 R&amp;D 과제 주관
       </div>
     </div>
 
@@ -129,16 +122,16 @@ description: 스마트카드, 시스템 통합(SI), 스마트팩토리, 금융·
     </div>
 
     <div class="career-detail">
-      <div class="career-detail-label">Technical Domain</div>
+      <div class="career-detail-label">Technical Domains</div>
       <div class="career-detail-content">
         고객사 정보시스템 구축 및 통합
       </div>
     </div>
 
     <div class="career-detail">
-      <div class="career-detail-label">Role &amp; Responsibility</div>
+      <div class="career-detail-label">Core Responsibilities</div>
       <div class="career-detail-content">
-        프로젝트 수행 관리(PM)
+        프로젝트 및 사업 관리
       </div>
     </div>
 
@@ -158,21 +151,21 @@ description: 스마트카드, 시스템 통합(SI), 스마트팩토리, 금융·
     <div class="career-detail">
       <div class="career-detail-label">Industry</div>
       <div class="career-detail-content">
-        스마트카드(USIM카드 및 금융 IC카드)
+        스마트카드
       </div>
     </div>
 
     <div class="career-detail">
-      <div class="career-detail-label">Technical Domain</div>
+      <div class="career-detail-label">Technical Domains</div>
       <div class="career-detail-content">
-        임베디드 소프트웨어, 보안
+        임베디드 소프트웨어, 보안 운영체제, 암호화
       </div>
     </div>
 
     <div class="career-detail">
-      <div class="career-detail-label">Role &amp; Responsibility</div>
+      <div class="career-detail-label">Core Responsibilities</div>
       <div class="career-detail-content">
-        제품 개발 리딩, 기술적 방향성 수립, (소규모)개발조직 관리<BR>
+        국내외 기술 표준 기반 제품 개발 및 품질인증 획득
       </div>
     </div>
 
