@@ -131,7 +131,7 @@ flowchart TD
     </div>
 
     <p class="career-business">
-      기체여과기 제조 및 설비보전, 스마트팩토리
+      스마트팩토리
     </p>
 
   </section>
