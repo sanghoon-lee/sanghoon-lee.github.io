@@ -60,14 +60,14 @@ description: 스마트카드, 시스템 통합(SI), 스마트팩토리, 금융·
     <div class="career-detail">
       <div class="career-detail-label">Technical Domain</div>
       <div class="career-detail-content">
-        대규모 트래픽 처리, 서버 개발, 서비스 아키텍처 개선
+        대규모 트래픽 처리, 서비스 아키텍처 개선
       </div>
     </div>
 
     <div class="career-detail">
       <div class="career-detail-label">Role &amp; Responsibility</div>
       <div class="career-detail-content">
-        서비스 개발 및 운영 총괄, 기술적 방향성 수립, 개발조직 관리
+        서비스 개발 및 운영 리딩, 기술적 방향성 수립, 개발조직 관리
       </div>
     </div>
 
@@ -96,16 +96,15 @@ description: 스마트카드, 시스템 통합(SI), 스마트팩토리, 금융·
     <div class="career-detail">
       <div class="career-detail-label">Technical Domain</div>
       <div class="career-detail-content">
-        산업용 IoT, 서버 개발, 대용량 데이터 수집 및 처리,
-        데이터 분석 및 시각화
+        산업용 IoT, 데이터 분석 및 시각화
       </div>
     </div>
 
     <div class="career-detail">
       <div class="career-detail-label">Role &amp; Responsibility</div>
       <div class="career-detail-content">
-        기술 리딩, 개발조직 및 기술연구소 운영,
-        정부 R&amp;D 과제 주관
+        서비스 개발 및 운영 리딩, 기술적 방향성 수립, 개발조직 관리<BR>
+        기술연구소 운영,정부 R&amp;D 과제 주관
       </div>
     </div>
 
@@ -139,8 +138,7 @@ description: 스마트카드, 시스템 통합(SI), 스마트팩토리, 금융·
     <div class="career-detail">
       <div class="career-detail-label">Role &amp; Responsibility</div>
       <div class="career-detail-content">
-        공동창업, 프로젝트 관리(PM),
-        소프트웨어 개발용역 사업관리
+        프로젝트 수행 관리(PM)
       </div>
     </div>
 
@@ -167,16 +165,14 @@ description: 스마트카드, 시스템 통합(SI), 스마트팩토리, 금융·
     <div class="career-detail">
       <div class="career-detail-label">Technical Domain</div>
       <div class="career-detail-content">
-        임베디드 소프트웨어, 보안 운영체제,
-        스마트카드 응용 소프트웨어, 국제 품질인증
+        임베디드 소프트웨어, 보안
       </div>
     </div>
 
     <div class="career-detail">
       <div class="career-detail-label">Role &amp; Responsibility</div>
       <div class="career-detail-content">
-        소프트웨어 개발, 제품 개발 리딩,
-        개발조직 관리, 기술 영업 지원(Pre-Sales)
+        제품 개발 리딩, 기술적 방향성 수립, (소규모)개발조직 관리<BR>
       </div>
     </div>
 
