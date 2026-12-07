@@ -104,7 +104,7 @@ description: 스마트카드, 시스템 통합(SI), 스마트팩토리, 금융·
       <div class="career-detail-label">Role &amp; Responsibility</div>
       <div class="career-detail-content">
         서비스 개발 및 운영 리딩, 기술적 방향성 수립, 개발조직 관리<BR>
-        기술연구소 운영,정부 R&amp;D 과제 주관
+        기술연구소 운영, 정부 R&amp;D 과제 주관
       </div>
     </div>
 
