@@ -54,14 +54,14 @@ description: 2002년부터 스마트카드, 시스템 통합(SI), 스마트팩�
     <div class="career-detail">
       <div class="career-detail-label">Technical Domains</div>
       <div class="career-detail-content">
-        대규모 트래픽 처리, 서비스 아키텍처 설계, 웹/앱 애플리케이션
+        대규모 트래픽 처리, 서비스 아키텍처 설계, 웹 · 앱 애플리케이션
       </div>
     </div>
 
     <div class="career-detail">
       <div class="career-detail-label">Core Responsibilities</div>
       <div class="career-detail-content">
-        서비스 운영 안정화 및 기술부채 청산, 시스템 고도화
+        서비스 운영 안정화, 기술부채 청산, 시스템 고도화
       </div>
     </div>
 
