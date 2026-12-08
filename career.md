@@ -54,14 +54,14 @@ description: 2002년부터 스마트카드, 시스템 통합(SI), 스마트팩�
     <div class="career-detail">
       <div class="career-detail-label">Technical Domains</div>
       <div class="career-detail-content">
-        대규모 트래픽 처리, 서비스 아키텍처 설계
+        대규모 트래픽 처리, 서비스 아키텍처 설계, 웹/앱 애플리케이션
       </div>
     </div>
 
     <div class="career-detail">
       <div class="career-detail-label">Core Responsibilities</div>
       <div class="career-detail-content">
-        서비스 운영 안정화, 기술적 방향성 수립
+        서비스 운영 안정화 및 기술부채 청산, 시스템 고도화
       </div>
     </div>
 
@@ -90,14 +90,14 @@ description: 2002년부터 스마트카드, 시스템 통합(SI), 스마트팩�
     <div class="career-detail">
       <div class="career-detail-label">Technical Domains</div>
       <div class="career-detail-content">
-        산업용 IoT, 데이터 분석 및 시각화
+        산업용 IoT, 데이터 분석 및 시각화, 웹 애플리케이션
       </div>
     </div>
 
     <div class="career-detail">
       <div class="career-detail-label">Core Responsibilities</div>
       <div class="career-detail-content">
-        개발조직 재정비, 기술적 방향성 수립, 정부 R&amp;D 과제 주관
+        개발조직 재정비, 기술적 방향성 수립, 정부 R&amp;D 과제수행 총괄
       </div>
     </div>
 
@@ -165,7 +165,7 @@ description: 2002년부터 스마트카드, 시스템 통합(SI), 스마트팩�
     <div class="career-detail">
       <div class="career-detail-label">Core Responsibilities</div>
       <div class="career-detail-content">
-        국내외 기술 표준 기반 제품 개발 및 품질인증 획득
+        국내외 기술 표준 기반 스마트카드 제품 개발
       </div>
     </div>
 
