@@ -158,7 +158,7 @@ description: 2002년부터 스마트카드, 시스템 통합(SI), 스마트팩�
     <div class="career-detail">
       <div class="career-detail-label">Technical Domains</div>
       <div class="career-detail-content">
-        임베디드 소프트웨어, 보안 운영체제, 암호화
+        임베디드 보안 운영체제, 암호화
       </div>
     </div>
 
