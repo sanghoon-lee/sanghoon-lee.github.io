@@ -351,9 +351,9 @@ flowchart TB
         VNIC["호스트 전용 어댑터<br/>192.168.56.1"]
 
         subgraph VBOX["VirtualBox"]
-            WAN["외부망 (WAN)<br/>192.168.56.0/24"]
+            WAN["외부망<br/>192.168.56.0/24"]
             DMZ["DMZ<br/>192.168.10.0/24"]
-            TRUST["Trust Zone (TRUST)<br/>192.168.20.0/24"]
+            TRUST["Trust Zone<br/>192.168.20.0/24"]
         end
 
         OS --- VNIC
