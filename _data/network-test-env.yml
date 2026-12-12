@@ -8,3 +8,5 @@ posts:
     url: "/2026/11/28/network-env2/"
   - title: "(3) 가상 네트워크 구성 방식의 이해"
     url: "/2026/11/29/network-env3/"
+  - title: "(4) VM 생성 및 공통 네트워크 환경 구성"
+    url: "/2026/12/12/network-env4/"
