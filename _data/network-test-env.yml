@@ -10,3 +10,5 @@ posts:
     url: "/2026/11/29/network-env3/"
   - title: "(4) VM 생성 및 공통 네트워크 환경 구성"
     url: "/2026/12/12/network-env4/"
+  - title: "(5) pfSense 설치 및 네트워크 인터페이스 구성"
+    url: "/2026/12/20/network-env5/"
