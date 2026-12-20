@@ -173,24 +173,7 @@ Netgate Installer는 설치에 필요한 패키지를 인터넷을 통해 다운
 - **LAN(Local Area Network)**: 내부 네트워크에 연결되는 인터페이스
 - **OPT(Optional)**: WAN과 LAN 이외에 추가로 사용하는 인터페이스
 
-설정이 완료되면 `ext-firewall`은 세 개의 가상 네트워크 어댑터를 통해 서로 다른 네트워크 영역에 연결될 것입니다.
-
-```mermaid
-flowchart TB
-    subgraph FW["ext-firewall (pfSense)"]
-        A1["Adapter 1"]
-        A2["Adapter 2"]
-        A3["Adapter 3"]
-    end
-
-    WAN["외부망 (WAN)<br/>192.168.56.0/24"]
-    DMZ["DMZ<br/>192.168.10.0/24"]
-    TRUST["Trust Zone<br/>192.168.20.0/24"]
-
-    A1 --- WAN
-    A2 --- DMZ
-    A3 --- TRUST
-```
+위와 같이 가상 네트워크 어댑터를 설정하여 `ext-firewall`을 서로 다른 세 개의 네트워크 영역에 연결했습니다.
 
 ### 2.2. 네트워크 인터페이스 할당
 
@@ -220,21 +203,33 @@ flowchart TB
 4. Optional 인터페이스로 `em1`을 입력합니다.
 5. 인터페이스 할당 내역을 확인하고 `y`를 입력하여 설정을 적용합니다.
 
+각 네트워크 영역과 가상 네트워크 어댑터, `pfSense`의 네트워크 인터페이스 간 대응 관계를 구성도로 표현하면 다음과 같습니다.
+
 ```mermaid
 flowchart TB
-    subgraph FW["ext-firewall (pfSense)"]
-        I1["WAN (em0)"]
-        I2["OPT1 (em1)"]
-        I3["LAN (em2)"]
-    end
-
     WAN["외부망 (WAN)<br/>192.168.56.0/24"]
     DMZ["DMZ<br/>192.168.10.0/24"]
     TRUST["Trust Zone (TRUST)<br/>192.168.20.0/24"]
 
-    I1 --- WAN
-    I2 --- DMZ
-    I3 --- TRUST
+    subgraph VM["ext-firewall"]
+        A1["Adapter 1"]
+        A2["Adapter 2"]
+        A3["Adapter 3"]
+
+        subgraph PF["pfSense"]
+            I1["WAN (em0)"]
+            I2["OPT1 (em1)"]
+            I3["LAN (em2)"]
+        end
+
+        A1 --- I1
+        A2 --- I2
+        A3 --- I3
+    end
+
+    WAN --- A1
+    DMZ --- A2
+    TRUST --- A3
 ```
 
 ### 2.3. IP 주소 설정
