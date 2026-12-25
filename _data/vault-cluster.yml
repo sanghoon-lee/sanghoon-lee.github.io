@@ -1,4 +1,4 @@
-title: Vault 클러스터 구축
+title: "[토이프로젝트] Vault 클러스터 구축"
 description: Vault 클러스터를 직접 구축하면서 개념부터 Leader Election, Failover, Load Balancer 구성까지 단계별로 정리한 시리즈입니다.
 
 posts:
