@@ -243,6 +243,8 @@ https://192.168.57.2
 
 <img class="sub-image" src="/assets/images/webconfigurator-blocked.png" alt="WebConfigurator 접속 실패">
 
+---
+
 ## 2. 트러블슈팅: WebConfigurator 접속 실패
 
 어느 부분에서 문제가 발생한 것인지 하나씩 확인해 보기로 했습니다.
