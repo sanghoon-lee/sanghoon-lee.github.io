@@ -306,7 +306,7 @@ pass in quick on em3 inet proto tcp from 192.168.57.1 to 192.168.57.2 port = htt
 | to 192.168.57.2 | 목적지 IP 주소 |
 | port = https | 목적지 포트 443 |
 
-관리용 네트워크를 통한 HTTPS 통신을 허용하기 위해 추가한 방화벽 정책도 정상적으로 적용되어 있었습니다.
+관리용 네트워크를 통한 `HTTPS` 통신을 허용하기 위해 추가한 방화벽 정책도 정상적으로 적용되어 있었습니다.
 
 ---
 
@@ -314,7 +314,7 @@ pass in quick on em3 inet proto tcp from 192.168.57.1 to 192.168.57.2 port = htt
 
 `pfSense`는 `WebConfigurator`를 제공하기 위한 웹 서버로 `Nginx`를 사용합니다. 방화벽 정책이 정상적으로 적용되어 있었으므로 `Nginx`의 실행 상태가 의심스러웠습니다.
 
-그래서 `pfSense`의 `Shell`에서 다음과 같이 `sockstat` 명령을 실행하여 Nginx에서 사용하고 있는 네트워크 소켓 정보를 확인했습니다.
+그래서 `pfSense`의 `Shell`에서 다음과 같이 `sockstat` 명령을 실행하여 `Nginx`에서 사용하고 있는 네트워크 소켓 정보를 확인했습니다.
 
 ```bash
 sockstat | grep nginx
@@ -327,9 +327,9 @@ root  nginx  40658  5  tcp4  *:80  *:*
 root  nginx  40658  6  tcp6  *:80  *:*
 ```
 
-문제의 원인을 찾은 것 같습니다. `Nginx`는 TCP 80 포트에서 연결을 대기하고 있었으며, TCP 443 포트에서 연결을 대기하는 소켓은 존재하지 않았습니다.
+문제의 원인을 찾은 것 같습니다. `Nginx`는 `TCP 80` 포트에서 연결을 대기하고 있었으며, `TCP 443` 포트에서 연결을 대기하는 소켓은 존재하지 않았습니다.
 
-즉, 방화벽에서는 `HTTPS` 통신을 허용하고 있었지만, 실제 `WebConfigurator`는 HTTP 방식으로 실행되고 있었던 것입니다.
+즉, 방화벽에서는 `HTTPS` 통신을 허용하고 있었지만, 실제 `WebConfigurator`는 `HTTP` 방식으로 실행되고 있었던 것입니다.
 
 ```mermaid
 flowchart TB
