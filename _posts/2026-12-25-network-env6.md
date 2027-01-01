@@ -362,13 +362,11 @@ flowchart TB
 easyrule pass opt2 tcp 192.168.57.1 192.168.57.2 80
 ```
 
-이어서 개인 노트북의 웹 브라우저에서 다음 주소로 접속했습니다.
+개인 노트북의 웹 브라우저에서 `HTTPS`가 아닌 `HTTP`로 접속해봤는데, 이전과 다르게 이번에는 `WebConfigurator`에 접속할 수 있었습니다.
 
 ```text
 http://192.168.57.2
 ```
-
-드디어 `WebConfigurator`에 접속할 수 있었습니다.
 
 <img class="sub-image" src="/assets/images/webconfigurator-allowed.png" alt="WebConfigurator 접속 성공">
 
