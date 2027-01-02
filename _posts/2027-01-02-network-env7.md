@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: "[토이프로젝트] VirtualBox를 활용한 DMZ와 Trust Zone 실습 환경 구축: (7) 단일 방화벽 기반의 라우팅 및 방화벽 정책 설정"
